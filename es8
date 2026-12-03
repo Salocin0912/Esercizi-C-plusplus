@@ -1,0 +1,5 @@
+/* 8. Array Dinamico di Puntatori a Oggetti
+Chiedi all'utente un numero intero N a runtime.
+Alloca dinamicamente un array di N puntatori a oggetti di tipo Libro (Libro** libreria = new Libro*[N]). 
+Popola ogni cella allocando un nuovo oggetto Libro. Stampa i titoli e poi esegui la pulizia della memoria nel corretto ordine inverso: 
+prima dealloca ogni singolo Libro* con delete, e infine dealloca l'array di puntatori con delete[]. */
