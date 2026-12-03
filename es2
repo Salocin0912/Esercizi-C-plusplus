@@ -1,0 +1,5 @@
+/* 2. Puntatori a Campi Dati
+Definisci una classe Prodotto con due attributi pubblici: double prezzoNetto e double prezzoLordo. 
+Nel main, crea un'istanza di Prodotto e dichiara un puntatore a membro (double Prodotto::*ptrPrezzo). 
+Usa questo puntatore per assegnare prima un valore a prezzoNetto e poi, riassegnando il puntatore, a prezzoLordo.
+Ripeti l'operazione utilizzando un oggetto Prodotto allocato dinamicamente (combinando l'operatore ->*) e ricorda di deallocarlo. */
