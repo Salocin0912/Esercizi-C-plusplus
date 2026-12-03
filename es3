@@ -1,0 +1,7 @@
+/* 3. Selezione del Costruttore su Heap
+Realizza una classe Connessione con tre costruttori:
+Costruttore di default (imposta IP a "127.0.0.1" e porta a 80).
+Costruttore con un parametro string ip (porta di default 8080).
+Costruttore con due parametri (string ip, int porta).
+Alloca dinamicamente tre oggetti Connessione usando rispettivamente tutti e tre i costruttori. 
+Stampa lo stato di ciascuna connessione e dealloca tutti e tre i puntatori, verificando nel distruttore quale IP viene disconnesso. */
