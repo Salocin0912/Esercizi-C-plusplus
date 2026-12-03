@@ -1,0 +1,10 @@
+/* 9. Puntatori a Campi Dati e Funzioni in un Sistema di Filtraggio
+Crea una classe Studente con tre campi pubblici: double votoScritto, double votoOrale e double votoProgetto.
+Scrivi due funzioni globali di valutazione: bool isSufficiente(double v) (v >= 18) e bool isEccellente(double v) (v >= 28). 
+Crea una funzione analizzaStudenti che accetta:
+Un array di puntatori a Studente (Studente** classe, int size)
+Un puntatore a membro della classe Studente (double Studente::*campoDaValutare)
+Un puntatore a funzione di criterio (bool (*criterio)(double))
+La funzione deve stampare gli studenti che soddisfano il criterio scelto sul campo specifico.
+Gestisci creazione e distruzione dinamica dell'array di studenti nel main. */
+ 
