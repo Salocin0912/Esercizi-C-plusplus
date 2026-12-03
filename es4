@@ -1,0 +1,5 @@
+/* 4. Puntatori a Funzioni e Callback
+Scrivi due funzioni globali int somma(int a, int b) e int moltiplica(int a, int b). 
+Crea una classe Calcolatrice che possiede un attributo privato di tipo puntatore a funzione (int (*operazione)(int, int)).
+Implementa un metodo void setOperazione(...) e un metodo int esegui(int x, int y) che invoca la funzione puntata. 
+Testa la classe allocandola dinamicamente e cambiando operazione a runtime. */
