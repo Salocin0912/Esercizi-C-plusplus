@@ -1,0 +1,5 @@
+/* 6. Composizione Dinamica e Distruttori
+Modifica l'esercizio precedente in modo che Automobile contenga un puntatore a Motore (Motore* m) anziché un oggetto per valore.
+Nel costruttore di Automobile, alloca dinamicamente il Motore sull'heap. 
+Implementa il distruttore di Automobile assicurandoti di deallocare m per evitare memory leak. 
+Verifica che alla chiamata di delete autoPtr vengano distrutti entrambi gli oggetti. */
